@@ -41,7 +41,7 @@ class _SharedPreferencesDemoScreenState
   Future<void> _bumpVisits() async {
     final v = _visits + 1;
     await _prefs.setInt(_kVisits, v);
-    //setState(() => _visits = v);
+    setState(() => _visits = v);
   }
 
   Future<void> _saveNickname() async {
@@ -65,6 +65,8 @@ class _SharedPreferencesDemoScreenState
     ).showSnackBar(const SnackBar(content: Text('Claus demo esborrades')));
     await _reloadStateFromPrefs();
   }
+
+
 
   @override
   void dispose() {

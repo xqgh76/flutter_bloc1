@@ -51,10 +51,12 @@ class _FormValidationScreenState extends State<FormValidationScreen> {
         child: ListView(
           padding: const EdgeInsets.all(16),
           children: [
+
             const SizedBox(height: 20),
+            
             TextFormField(
               decoration: const InputDecoration(
-                labelText: 'NomZZZZ',
+                labelText: 'Nom',
                 border: OutlineInputBorder(),
               ),
               textInputAction: TextInputAction.next,
@@ -69,6 +71,7 @@ class _FormValidationScreenState extends State<FormValidationScreen> {
               },
               onSaved: (v) => _savedName = v ?? '',
             ),
+            
             const SizedBox(height: 12),
             TextFormField(
               decoration: const InputDecoration(
